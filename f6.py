@@ -1,0 +1,1 @@
+print("f6 is added in main")
